@@ -18,3 +18,5 @@ export enum SectionId {
   TESTIMONIALS = 'testimonials',
   CONTACT = 'contact',
 }
+
+export type PolicyKey = 'privacy' | 'terms' | 'security' | 'cookies' | 'refund';

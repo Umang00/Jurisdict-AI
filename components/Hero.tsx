@@ -1,7 +1,7 @@
 import React from 'react';
 import { Button } from './Button';
 import { SectionId } from '../types';
-import { Scale, ChevronRight } from 'lucide-react';
+import { ChevronRight } from 'lucide-react';
 
 export const Hero: React.FC = () => {
   const scrollToDemo = () => {
@@ -16,15 +16,11 @@ export const Hero: React.FC = () => {
     <section id={SectionId.HERO} className="relative pt-24 pb-20 lg:pt-36 lg:pb-28 overflow-hidden">
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-100 border border-slate-200 text-legal-800 text-xs font-bold uppercase tracking-widest mb-8 shadow-sm">
-            <Scale className="w-3 h-3 text-legal-accent" />
-            <span>Exclusively for Ontario Lawyers</span>
-          </div>
           
           <h1 className="text-4xl md:text-6xl font-serif text-legal-900 leading-tight mb-8">
-            AI for Lawyers Isn’t About Creativity. <br className="hidden md:block" />
+            AI for Lawyers: <br className="hidden md:block" />
             <span className="text-legal-accent italic relative">
-              It’s About Reliability.
+              Reliability, Not Creativity.
               <svg className="absolute w-full h-3 -bottom-1 left-0 text-legal-accent/20 -z-10" viewBox="0 0 100 10" preserveAspectRatio="none">
                 <path d="M0 5 Q 50 10 100 5" stroke="currentColor" strokeWidth="8" fill="none" />
               </svg>
@@ -32,7 +28,8 @@ export const Hero: React.FC = () => {
           </h1>
           
           <p className="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed">
-            General AI chats. <strong>Jurisdict researches.</strong> Generate jurisdiction-correct memos in 20 seconds using a strict hierarchy of authority: Statutes > Appellate > Trial.
+            Generate jurisdiction-correct memos in seconds using strict Ontario hierarchy:<br className="hidden sm:block" /> 
+            <span className="font-semibold text-legal-900">Statutes &gt; Appellate Decisions &gt; Trial Level.</span>
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -45,7 +42,7 @@ export const Hero: React.FC = () => {
             </Button>
           </div>
           <p className="mt-6 text-xs text-slate-400 font-medium tracking-wide uppercase">
-            Full Access • No Credit Card Required • Zero Training Needed
+            Full Access &bull; No Credit Card Required &bull; Zero Training Needed
           </p>
         </div>
       </div>

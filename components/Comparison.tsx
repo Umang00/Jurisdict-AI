@@ -61,7 +61,7 @@ export const Comparison: React.FC = () => {
                    <div className="w-5 h-5 rounded-full bg-green-100 text-green-600 flex items-center justify-center shrink-0 mt-0.5">
                      <Check className="w-3 h-3" />
                    </div>
-                   <span>Hierarchy: Statutes > Appellate</span>
+                   <span>Hierarchy: Statutes &gt; Appellate</span>
                 </div>
 
                  {/* Row 3 */}
